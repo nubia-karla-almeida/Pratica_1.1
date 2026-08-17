@@ -14,5 +14,16 @@ round(prop.table(table(dados$sexo)) * 100, 2)
 round(prop.table(table(dados$estabelecimento)) * 100, 2)
 round(prop.table(table(dados$sexo, dados$estabelecimento), margin = 2) * 100, 2)
 
+# Medidas descritivas para as variáveis duração e valor
+quantile(dados$duracao, c(0.25, 0.50, 0.75))
+mean(dados$duracao)
+sd(dados$duracao)
+quantile(dados$valor, c(0.25, 0.50, 0.75))
+mean(dados$valor)
+sd(dados$valor)
+
+# Aqui entrarão nos comandos
+
+
 git config --global user.email "nubia_karla@id.uff.br"
 git config --global user.name "nubia-karla-almeida"
